@@ -5,5 +5,5 @@ Here you find more details about this project and the Netscape Bookmark file for
 **Contents:**
 - [Netscape Bookmarks File Format](https://github.com/FlyingWolFox/Netscape-Bookmarks-File-Parser/wiki/Netscape-Bookmarks-File-Format)
 - [Code Documentation](https://github.com/FlyingWolFox/Netscape-Bookmarks-File-Parser/wiki/Code-Documentation)
-- [Parser]()
+- [The Parser](https://github.com/FlyingWolFox/Netscape-Bookmarks-File-Parser/wiki/The-Parser)
 - [About this project]()
