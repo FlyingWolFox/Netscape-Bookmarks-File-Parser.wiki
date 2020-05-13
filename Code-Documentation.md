@@ -79,7 +79,7 @@ private             # equals to the PRIVATE attribute
 tags                # tags of this shortcut, if present
 icon_url_fake       # true if the ICON_URI attribute start with fake-favicon-uri.
 icon_url            # the favicon url if icon_url_fake is false and the attribute ICON_URI is present
-icon_base64         # the favicon encoded in base64. Commonly is a png image. The string here can be really big
+icon_base64         # the format/encoding of the favicon and the favicon encoded data. Commonly is a png image encoded with base64. The string here can be really big
 feed                # true if the attribute FEED  is present. Legacy support for feeds
 web_slice           # true if the attribute WEBSLICE is present. Legacy support for web slices
 comment             # comment of the shortcut if present
