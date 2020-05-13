@@ -310,7 +310,8 @@ out == ['<DT><H3>Folder</H3>',
 #### `create_file(netscape_bookmarks_file: NetscapeBookmarksFile, print_meta=True)`
 
 Responsible to create the html file. It'll create the meta (if print_meta == True)
-and start the folder creation recursion loop. This function is added to
+and start the folder creation recursion loop. The file is put in netscape_bookmarks_file.html and returns
+the lines of the file, without line breaks. This function is added to
 the NetscapeBookmarkFile class at import time
 
 #### `add_creator(cls)`
