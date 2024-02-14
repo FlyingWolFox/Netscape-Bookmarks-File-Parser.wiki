@@ -152,6 +152,10 @@ data are separated by a comma
 * **Comment**: not present in the `A` tag, but in the line next to it, in a `DD` tag
 without closing
 
+* **SHORTCUTURL**: the address bar shortcut keyword that is associated with the bookmark.
+Used by Firefox. When the keyword is entered in the address bar that's associated with a bookmark,
+Firefox will automatically navigate to that bookmarked page
+
 #### Feed attributes
 
 In addition to shortcuts attributes, feed have the following attributes:
