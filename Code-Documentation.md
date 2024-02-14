@@ -56,7 +56,7 @@ Variables:
 personal_toolbar    # true if the folder is the bookmarks toolbar
 items               # list that contains all items inside this folder
 children            # list that contains all subfolders inside this folder
-entries             # list that contains all entries (shortcuts) inside this folder
+shortcuts           # list that contains all shortcuts inside this folder
 ```
 
 Methods:
