@@ -81,7 +81,7 @@ in place of it, being {url} the same of `HREF`
 Other attributes that are not common: `PRIVATE="1"` (possibily private shortcut),
 `TAGS=['{tag}, {tag}, ...]` (some browser have tag list for bookmarks, however some
 of these doesn't export them),`SHORTCUTURL="{shortcut}"` (address bar shortcut
-keyword, used by Firefox, see #8)
+keyword, used by Firefox, see [#8](https://github.com/FlyingWolFox/Netscape-Bookmarks-File-Parser/issues/8))
 
 There may be, after the shortcut tag, a `DD` tag with a comment:
 ```html
