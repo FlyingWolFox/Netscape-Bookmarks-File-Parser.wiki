@@ -83,6 +83,7 @@ icon_base64         # the format/encoding of the favicon and the favicon encoded
 feed                # true if the attribute FEED  is present. Legacy support for feeds
 web_slice           # true if the attribute WEBSLICE is present. Legacy support for web slices
 comment             # comment of the shortcut if present
+shortcut_url        # the shortcut keyword associated with the shortcut, if set. Used by firefox (see #8)
 ```
 
 Doesn't have any any methods.
